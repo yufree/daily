@@ -1,5 +1,5 @@
 ---
-title: 'myman 0.16.0 on CRAN: Tree more waves!'
+title: 'myman 0.16.0 on CRAN: Three more waves!'
 date: '2026-12-02'
 linkTitle: http://dirk.eddelbuettel.com/blog/2026/12/02#myman_0.16.0
 source: 'Thinking inside the box   '
